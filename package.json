@@ -2,7 +2,7 @@
   "name": "flotiq-gatsby-portfolio-1",
   "private": true,
   "description": "A projects portfolio starter for Gatsby",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": "MIT",
   "author": "Flotiq team <helo@flotiq.com> (https://flotiq.com/)",
   "scripts": {
