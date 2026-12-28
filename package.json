@@ -2,7 +2,7 @@
   "name": "flotiq-gatsby-portfolio-1",
   "private": true,
   "description": "A projects portfolio starter for Gatsby",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": "MIT",
   "author": "Flotiq team <helo@flotiq.com> (https://flotiq.com/)",
   "scripts": {
@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@fontsource/playfair-display": "^5.1.1",
-    "@fontsource/sora": "^5.1.1",
+    "@fontsource/sora": "^5.2.5",
     "@headlessui/react": "^2.2.0",
     "@heroicons/react": "1.0.6",
     "@popperjs/core": "^2.11.8",
@@ -37,7 +37,7 @@
     "gatsby-source-flotiq": "^5.3.1",
     "gatsby-transformer-sharp": "^5.14.0",
     "moment": "^2.30.1",
-    "node": "^23.9.0",
+    "node": "^23.11.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-helmet": "^6.1.0",
@@ -53,7 +53,7 @@
     "@babel/preset-react": "^7.26.3",
     "@hot-loader/react-dom": "17.0.2",
     "@typescript-eslint/parser": "^8.25.0",
-    "autoprefixer": "^10.4.20",
+    "autoprefixer": "^10.4.21",
     "babel-eslint": "^10.1.0",
     "cross-env": "^7.0.3",
     "dotenv": "^16.4.7",
@@ -68,7 +68,7 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "gatsby-plugin-postcss": "^6.14.0",
     "postcss": "^8.5.3",
-    "prettier": "^3.5.2",
+    "prettier": "^3.5.3",
     "tailwindcss": "^3.4.17"
   },
   "repository": {
