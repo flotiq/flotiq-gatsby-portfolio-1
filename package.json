@@ -50,7 +50,7 @@
     "@babel/eslint-parser": "^7.26.8",
     "@babel/plugin-syntax-flow": "^7.26.0",
     "@babel/plugin-transform-react-jsx": "^7.25.9",
-    "@babel/preset-react": "^7.26.3",
+    "@babel/preset-react": "^7.29.17",
     "@hot-loader/react-dom": "17.0.2",
     "@typescript-eslint/parser": "^8.25.0",
     "autoprefixer": "^10.4.21",
